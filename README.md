@@ -1,4 +1,6 @@
 # work-access-tools
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-throttler300-work-access-tools-6482872b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-throttler300-work-access-tools-6482872b)
+
 
 Hosted MCP tools for agents:
 
